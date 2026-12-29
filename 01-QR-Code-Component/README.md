@@ -24,10 +24,9 @@ A simple QR code component that directs users to the Frontend Mentor website, bu
 ![Mobile view of the QR code component](./images/qr-code-mobile-view.png)
 
 
-
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
+- Solution URL: [GitHub Repository](https://github.com/Tanu1490/Frontend-Mentor-Challenges/tree/main/01-QR-Code-Component)
 - Live Site URL:  [QR Code Component](https://qr-code-component-tanu1490.vercel.app/)
 
 ## My process
@@ -45,7 +44,7 @@ A simple QR code component that directs users to the Frontend Mentor website, bu
 
 - **CSS Grid and Flexbox:** Both are modern CSS layout systems. Grid is two-dimensional, allowing us to work with rows and columns, while Flexbox is one-dimensional and works along a single axis.
 
-- **Centering elements:** A component can be centered using either CSS Grid or Flexbox.
+- **Centering with Flexbox:** I learned how to center a component horizontally and vertically using `justify-content` and `align-items`. I also learned that the parent container needs sufficient height, such as `min-height: 100vh`, for vertical centering to work.
 
 - **CSS Box Model:** By default, CSS uses `content-box`, where padding and borders are added outside the specified width and height. With `border-box`, the specified width and height include the content, padding, and border.
 
