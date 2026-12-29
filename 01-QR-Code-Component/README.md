@@ -26,7 +26,7 @@ A simple QR code component that directs users to the Frontend Mentor website, bu
 
 ### Links
 
-- Solution URL: [GitHub Repository](https://github.com/Tanu1490/Frontend-Mentor-Challenges/tree/main/01-QR-Code-Component)
+- Solution URL: [Frontend Mentor](https://www.frontendmentor.io/solutions/qr-code-component-using-html-css-and-flexbox-Rp1o5Z1jpP)
 - Live Site URL:  [QR Code Component](https://qr-code-component-tanu1490.vercel.app/)
 
 ## My process
